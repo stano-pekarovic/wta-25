@@ -1,2 +1,2 @@
 # wta-25
-Ahojte
+Ďakujem za pomoc!
