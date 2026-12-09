@@ -1,2 +1,3 @@
 user: Natalia
-favourite vegetable: carrot
+oblubena zelenina: mrkva
+oblubeny napoj: kava
